@@ -1,0 +1,66 @@
+{
+  "type": "FeatureCollection",
+  "name": "蔷薇",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [136.8, 10.6]
+      },
+      "properties": {
+        "id": 1,
+        "typhoonName": "蔷薇",
+        "pointName": "第一点",
+        "time": "2026-05-27T20:00:00",
+        "lng": 136.8,
+        "lat": 10.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [135.6, 12.9]
+      },
+      "properties": {
+        "id": 2,
+        "typhoonName": "蔷薇",
+        "pointName": "第二点",
+        "time": "2026-05-28T08:00:00",
+        "lng": 135.6,
+        "lat": 12.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [134.8, 14.0]
+      },
+      "properties": {
+        "id": 3,
+        "typhoonName": "蔷薇",
+        "pointName": "第三点",
+        "time": "2026-05-28T20:00:00",
+        "lng": 134.8,
+        "lat": 14.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.6, 15.3]
+      },
+      "properties": {
+        "id": 4,
+        "typhoonName": "蔷薇",
+        "pointName": "第四点",
+        "time": "2026-05-29T08:00:00",
+        "lng": 133.6,
+        "lat": 15.3
+      }
+    }
+  ]
+}
